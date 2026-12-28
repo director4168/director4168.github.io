@@ -1,9 +1,12 @@
 {
   "name": "DCrikkahub",
-  "time": "",
-  "versionCode": "",
-  "versionName": "",
-  "update_content": "",
+  "time": "Test",
+  "versionCode": "999999999",
+  "versionName": "DCvTest",
+  "compulsory": false,
+  "update_content": "这是一条DC版本更新测试，**请勿更新**，忽略即可",
   "DownloadUrl": "",
-  "SHA256": ""
+  "DownloadUrl_armabi_v7a": "",
+  "SHA256": "",
+  "SHA256_armabi_v7a": ""
 }
