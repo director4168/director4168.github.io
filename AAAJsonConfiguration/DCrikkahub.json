@@ -3,7 +3,6 @@
   "time": "Test, `time`字段",
   "versionCode": "300000000",
   "versionName": "DCvTest, `versionName`字段",
-  "compulsory": true,
   "update_content": "这是一条DC版本更新测试，**请勿更新**，忽略即可",
   "DownloadUrl": "https://github.com/director4168/Rikkahub-DC/releases/download/DCv3.5.0-beta--3.4.1/app-github-arm64-v8a-release.apk",
   "SHA256": "18e85de2e6fddbd1757ffc7428f9cdd2c4f953ba9a51949c628d73b2733f2648"
